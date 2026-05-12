@@ -19,6 +19,18 @@ $(document).ready(function() {
         }
     });
 
+    // gestion du menu mobile
+    $('#mobile-menu').on('click', function() {
+        $('#nav-links').toggleClass('active');
+        $(this).find('i').toggleClass('fa-bars fa-times');
+    });
+
+    // fermer le menu mobile lors du clic sur un lien
+    $('.nav-links a').on('click', function() {
+        $('#nav-links').removeClass('active');
+        $('#mobile-menu').find('i').removeClass('fa-times').addClass('fa-bars');
+    });
+
     // animation des barres de competences
     function animateSkills() {
         $('.progress-fill').each(function() {
