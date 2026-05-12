@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Personnel | Elmehdi Elouafi</title>
+    <meta name="description" content="CV interactif de Elmehdi Elouafi, développeur web.">
+
+    <!-- polices google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- icones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- feuille de style -->
+    <link rel="stylesheet" href="ressources/css/style.css">
+
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+
+    <!-- react -->
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+
+    <!-- babel pour jsx -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- menu -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo-link">
+                <img src="ressources/img/logo.png" alt="EE Logo" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#education">Formation</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- accueil -->
+    <header class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="greeting">Bonjour, je suis</span>
+                <h1 class="name">Elmehdi Elouafi</h1>
+                <h2 class="title">Développeur Web & Logiciel</h2>
+                <p class="tagline">Je conçois des expériences numériques interactives, performantes et esthétiques.</p>
+
+                <div class="social-links">
+                    <a href="mailto:elouafimehdi48@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/elmehdi-elouafi-659b26266" class="social-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/northernblade1" class="social-btn" target="_blank"
+                        rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-image-inner">
+                    <!-- photo de profil -->
+                    <img src="ressources/img/profile.jpeg" alt="Photo de Elmehdi Elouafi" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- a propos -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="about-content glass-card reveal">
+                <p>Passionné par l'informatique et les nouvelles technologies, je suis actuellement étudiant en Licence
+                    Informatique. Mon parcours m'a permis d'acquérir de solides bases en algorithmique et en
+                    développement logiciel, avec un intérêt particulier pour la création d'interfaces web modernes et
+                    dynamiques.</p>
+                <p>Je suis toujours à la recherche de nouveaux défis techniques pour approfondir mes connaissances. En
+                    dehors du code, je m'intéresse au design UI/UX, ce qui me permet d'aborder les projets avec une
+                    vision complète, alliant performance technique et confort utilisateur.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- competences -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">Mes Compétences</h2>
+            <div class="skills-grid">
+                <div class="skill-category glass-card reveal">
+                    <h3><i class="fas fa-code"></i> Frontend</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>HTML</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>CSS</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="70%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>JavaScript</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="70%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>ReactJS</span>
+                            <span>40%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="40%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card reveal">
+                    <h3><i class="fas fa-server"></i> Backend & Outils</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Node.js</span>
+                            <span>20%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="20%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Git</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="60%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>UI/UX Design</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card reveal">
+                    <h3><i class="fas fa-laptop-code"></i> Programmation Logicielle</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>C/C++</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Java</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- parcours -->
+    <section class="section education" id="education">
+        <div class="container">
+            <h2 class="section-title">Parcours Académique</h2>
+            <div class="accordion-container">
+                <!-- anime avec jquery -->
+                <div class="accordion-item glass-card reveal">
+                    <div class="accordion-header">
+                        <div class="accordion-title-area">
+                            <h3>Licence L2 Informatique</h3>
+                            <span class="date">2025 - 2026</span>
+                        </div>
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Université des Sciences. Spécialisation en développement web, algorithmique avancée et bases
+                            de données.</p>
+                        <ul class="course-list">
+                            <li>Programmation Web 2 (HTML/CSS, jQuery, React)</li>
+                            <li>Architecture des Ordinateurs</li>
+                            <li>Bases de Données Relationnelles</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item glass-card reveal">
+                    <div class="accordion-header">
+                        <div class="accordion-title-area">
+                            <h3>Licence L1 Mathématiques et Informatique</h3>
+                            <span class="date">2024 - 2025</span>
+                        </div>
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Acquisition des fondamentaux en mathématiques appliquées et introduction à la programmation.
+                        </p>
+                        <ul class="course-list">
+                            <li>Introduction à l'algorithmique (C/C++)</li>
+                            <li>Algèbre linéaire et analyse</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item glass-card reveal">
+                    <div class="accordion-header">
+                        <div class="accordion-title-area">
+                            <h3>Baccalauréat Sciences Mathématiques</h3>
+                            <span class="date">2023 - 2024</span>
+                        </div>
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Mention Très Bien. Formation rigoureuse en sciences exactes avec une forte composante
+                            analytique.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- conteneur react -->
+    <div id="react-root"></div>
+
+    <!-- pied de page -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Elmehdi Elouafi.</p>
+        </div>
+    </footer>
+
+    <!-- scripts js -->
+    <script src="ressources/js/main.js"></script>
+    <!-- composants react -->
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+
+        // composant carte projet
+        const CarteProjet = ({ title, description, imageIcon, tech, link }) => {
+            return (
+                <div className="project-card glass-card reveal">
+                    <div className="project-image">
+                        <i className={imageIcon}></i>
+                    </div>
+                    <h3 className="project-title">{title}</h3>
+                    <p className="project-desc">{description}</p>
+                    <div className="project-tech">
+                        {tech.map((t, index) => (
+                            <span key={index} className="tech-tag">{t}</span>
+                        ))}
+                    </div>
+                    <a href={link} className="project-link" target="_blank" rel="noopener noreferrer">
+                        Voir le projet <i className="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            );
+        };
+
+        // section projets
+        const SectionProjets = () => {
+            const projectsData = [
+                {
+                    id: 1,
+                    title: "MonCampusDocs",
+                    description: "Un site web complet dédié au partage de documents académiques et de ressources pour les étudiants du campus. Interface intuitive et responsive.",
+                    imageIcon: "fas fa-graduation-cap",
+                    tech: ["HTML/CSS", "JavaScript", "Web Design"],
+                    link: "https://github.com/northernblade1/moncampusdocs"
+                },
+                {
+                    id: 2,
+                    title: "Jeu Vidéo 'Train Vie'",
+                    description: "Un jeu de simulation et de gestion développé en C++, intégrant des mécaniques orientées objet, la gestion de ressources et des interactions en temps réel.",
+                    imageIcon: "fas fa-train",
+                    tech: ["C++", "Programmation Orientée Objet", "Algorithmique"],
+                    link: "#"
+                }
+            ];
+
+            return (
+                <section className="section projects" id="projects">
+                    <div className="container">
+                        <h2 className="section-title">Expériences & Projets</h2>
+                        <div className="projects-grid">
+                            {projectsData.map(project => (
+                                <CarteProjet
+                                    key={project.id}
+                                    title={project.title}
+                                    description={project.description}
+                                    imageIcon={project.imageIcon}
+                                    tech={project.tech}
+                                    link={project.link}
+                                />
+                            ))}
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        // section contact
+        const SectionContact = () => {
+            return (
+                <section className="section contact" id="contact">
+                    <div className="container">
+                        <h2 className="section-title">Contact</h2>
+                        <div className="contact-container">
+                            <div className="contact-info reveal">
+                                <h3>Discutons de votre prochain projet !</h3>
+                                <p>Je suis actuellement à la recherche de nouvelles opportunités (stage ou alternance). N'hésitez pas à me contacter via ce formulaire ou directement sur mes réseaux sociaux.</p>
+
+                                <div className="contact-details">
+                                    <div className="contact-detail-item">
+                                        <div className="contact-icon"><i className="fas fa-envelope"></i></div>
+                                        <div className="contact-detail-content">
+                                            <span>Email</span>
+                                            <a href="mailto:elouafimehdi48@gmail.com">elouafimehdi48@gmail.com</a>
+                                        </div>
+                                    </div>
+                                    <div className="contact-detail-item">
+                                        <div className="contact-icon"><i className="fas fa-phone-alt"></i></div>
+                                        <div className="contact-detail-content">
+                                            <span>Téléphone</span>
+                                            <a href="tel:0631142952">06 31 14 29 52</a>
+                                        </div>
+                                    </div>
+                                    <div className="contact-detail-item">
+                                        <div className="contact-icon"><i className="fas fa-map-marker-alt"></i></div>
+                                        <div className="contact-detail-content">
+                                            <span>Localisation</span>
+                                            <a>Marrakech, Maroc</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div className="contact-form-wrapper reveal">
+                                {/* la validation se fait via jquery dans main.js */}
+                                <form id="contact-form" noValidate>
+                                    <div className="form-group">
+                                        <input type="text" id="name" className="form-control" placeholder="Votre nom complet" />
+                                    </div>
+                                    <div className="form-group">
+                                        <input type="email" id="email" className="form-control" placeholder="Votre adresse email" />
+                                    </div>
+                                    <div className="form-group">
+                                        <textarea id="message" className="form-control" placeholder="Votre message..."></textarea>
+                                    </div>
+                                    <button type="submit" className="btn-submit">
+                                        Envoyer le message <i className="fas fa-paper-plane" style={{ marginLeft: '8px' }}></i>
+                                    </button>
+                                    <div id="form-feedback" className="form-message"></div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        // composant principal app
+        const App = () => {
+            return (
+                <React.Fragment>
+                    <SectionProjets />
+                    <SectionContact />
+                </React.Fragment>
+            );
+        };
+
+        // affichage
+        const rootElement = document.getElementById('react-root');
+        const root = ReactDOM.createRoot(rootElement);
+        root.render(<App />);
+    </script>
+</body>
+
+</html>
